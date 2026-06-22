@@ -1,0 +1,6 @@
+.env
+config.json
+__pycache__/
+node_modules/
+venv/
+*.log
